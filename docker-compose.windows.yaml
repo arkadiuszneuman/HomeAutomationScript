@@ -1,6 +1,6 @@
 services:
     ha:
-        image: homeassistant/home-assistant:2026.11
+        image: homeassistant/home-assistant:2026.12
         # ports:
         # - 8123:8123
         volumes:
@@ -70,7 +70,7 @@ services:
         restart: unless-stopped
 
     influxdb:
-        image: influxdb:2.10.1
+        image: influxdb:2.10.3
         ports:
             - 8086:8086
         volumes:
